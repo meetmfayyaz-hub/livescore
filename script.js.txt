@@ -1,0 +1,11 @@
+function updateScore() {
+
+  document.getElementById("score").innerText = "15-0";
+  document.getElementById("overs").innerText = "1.2 Overs";
+
+  document.getElementById("crr").innerText = "CRR: 12.50";
+
+}
+
+// har 5 second me change
+setInterval(updateScore, 5000);

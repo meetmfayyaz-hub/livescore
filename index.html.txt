@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Live Score</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="top-bar">
+
+  <div class="team left">
+    <h2 id="team1">RR</h2>
+    <h1 id="score">7-0</h1>
+    <p id="overs">0.3 Overs</p>
+  </div>
+
+  <div class="center">
+    <div class="blast">🔥</div>
+  </div>
+
+  <div class="team right">
+    <h2 id="team2">CSK</h2>
+    <p>RR</p>
+  </div>
+
+</div>
+
+<div class="stats">
+  <p id="crr">CRR: 14.00</p>
+  <p id="rrr">RRR: 6.21</p>
+  <p id="pship">P'SHIP: 7 (3)</p>
+</div>
+
+<div class="recent">
+  <p>Recent: 2 1 4</p>
+</div>
+
+<div class="players">
+
+  <div class="card">
+    <h3>Y. JAISWAL</h3>
+    <p>3 (2)</p>
+  </div>
+
+  <div class="card">
+    <h3>V. SOORYA</h3>
+    <p>4 (1)</p>
+  </div>
+
+  <div class="card">
+    <h3>M. HENRY</h3>
+    <p>0/7 (0.3)</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
